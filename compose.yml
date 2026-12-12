@@ -16,5 +16,6 @@ services:
       - 8006:8006
     volumes:
       - ./qemu:/storage
+      - ./example:/shared
     restart: always
     stop_grace_period: 2m
